@@ -1,0 +1,19 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.lt3]
+@="movfile"
+@="mp3file"
+@="mp4file"
+@="webpfile"
+@="wavfile"
+@="flacfile"
+@="oggfile"
+@="pngfile"
+@="jpgfile"
+@="jpegfile"
+@="bmpfile"
+@="icofile"
+@="fbxfile"
+@="objfile"
+@="stlfile"
+@="bspfile"
