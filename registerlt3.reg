@@ -17,3 +17,5 @@ Windows Registry Editor Version 5.00
 @="objfile"
 @="stlfile"
 @="bspfile"
+
+// With this, vital filetypes such as 3D Models and Media types can be read into LiamTek.
